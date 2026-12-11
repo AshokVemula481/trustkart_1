@@ -1,0 +1,6 @@
+{
+  "name": "TrustKart",
+  "description": "A trustworthy, minimal AI shopping assistant for Indian shoppers featuring ML fake-review detection, transparent Trust Scores, and genuine-only review summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
